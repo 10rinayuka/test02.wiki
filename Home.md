@@ -15,6 +15,6 @@ Welcome to the test02 wiki!
 # How to reset back to a version in lcoal and push to the remote?
 1. find the version you need to reset use. > git log
 2. reset the version in local.
-> git reset --hard <version/commit id>
+* > git reset --hard <version/commit id>
 3. push to the remote.
-> git push -f origin master
+* > git push -f origin master
