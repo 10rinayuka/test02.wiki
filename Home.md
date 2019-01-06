@@ -9,5 +9,5 @@ Welcome to the test02 wiki!
 4. create a new project in remote that name is same to the local project
 5. copy the ssh key
 6. push local project to the remote
-> git remote add origin master <5. ssh key>
-> git push -u origin master
+* > git remote add origin master <5. ssh key>
+* > git push -u origin master
