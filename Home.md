@@ -4,6 +4,7 @@ Welcome to the test02 wiki!
 2. create a new file in the new project
 3. > git add <file>
    > git commit -m 'xxx'
+
 4. create a new project in remote that name is same to the local project
 5. copy the ssh key
 6. > git remote add origin master <5. ssh key>
